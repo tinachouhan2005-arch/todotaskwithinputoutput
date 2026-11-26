@@ -1,0 +1,16 @@
+<h1 class="text-center bg-dark text-white p-2">Todo Curd with Input Output </h1>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <app-todo-form (emitNewTodo)="getNewTodo($event)"
+           [getEditTodo]="editTodo"
+           (emitUpdateTodo)="getUpdateTodo($event)"></app-todo-form>
+        </div>
+        <div class="col-md-6">
+            <app-todolist [todo]="todosArr"
+             (emitEditTodo)="getEditTodo($event)"
+             (emitDeleteTodo)="getDeleteTodo($event)"></app-todolist>
+        </div>
+    </div>
+</div>
